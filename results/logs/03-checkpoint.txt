@@ -1,0 +1,5 @@
+== checkpoint ==
+OK checkpoint point=after_prefix steps=8 acc=31 mix=78485b6703def58c input_id=prefix-alpha input_hash=998c466089341a86 pid=2256 elapsed_ns=45746
+ORACLE_MATCH checkpoint
+checkpoint_sha256 96926a336d04f2c5aa225f8ff5aeea8213bf63455a972175eccfc6ee55bd201e
+checkpoint_bytes 179

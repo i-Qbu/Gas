@@ -1,0 +1,27 @@
+== resume A and B same input ==
+OK resume steps=14 acc=68 mix=d80037877af8b7e0 pid=1956 elapsed_ns=79587
+OK resume steps=14 acc=68 mix=d80037877af8b7e0 pid=1957 elapsed_ns=78356
+shell_pid_a 1956 shell_pid_b 1957 rc_a 0 rc_b 0
+Traceback (most recent call last):
+  File "/agent/gas-001/tests/oracle.py", line 250, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/agent/gas-001/tests/oracle.py", line 246, in main
+    return args.func(args)
+           ^^^^^^^^^^^^^^^
+  File "/agent/gas-001/tests/oracle.py", line 132, in cmd_check_result
+    if args.values:
+       ^^^^^^^^^^^
+AttributeError: 'Namespace' object has no attribute 'values'
+Traceback (most recent call last):
+  File "/agent/gas-001/tests/oracle.py", line 250, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/agent/gas-001/tests/oracle.py", line 246, in main
+    return args.func(args)
+           ^^^^^^^^^^^^^^^
+  File "/agent/gas-001/tests/oracle.py", line 132, in cmd_check_result
+    if args.values:
+       ^^^^^^^^^^^
+AttributeError: 'Namespace' object has no attribute 'values'
+pid_checkpoint 1942 pid_resume_a 1956 pid_resume_b 1957

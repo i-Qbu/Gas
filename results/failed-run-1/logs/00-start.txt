@@ -1,0 +1,6 @@
+GAS-001 reproduce start 2026-12-25T12:10:02Z
+spec_commit 4629f8fb20d16b9e201caf991844c3c706da9558
+4629f8f Add the deterministic checkpoint program, fixtures, and reproduction script.
+f2cd1de Pin GAS-001 success and failure criteria before the run.
+Linux cursor 6.12.120+ #1 SMP PREEMPT_DYNAMIC Wed Dec 23 00:59:52 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0

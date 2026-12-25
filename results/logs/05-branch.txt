@@ -1,0 +1,10 @@
+== branch A and B different inputs ==
+OK resume steps=14 acc=59 mix=88d647bb555a2cad pid=2298 elapsed_ns=57193
+OK resume steps=14 acc=44 mix=13f116e527e7d1ec pid=2302 elapsed_ns=57400
+ckpt_before 96926a336d04f2c5aa225f8ff5aeea8213bf63455a972175eccfc6ee55bd201e
+ckpt_after  96926a336d04f2c5aa225f8ff5aeea8213bf63455a972175eccfc6ee55bd201e
+a_after_a 280aae391bc19feeaada8da3c18cef75561916331ae0caee55d967cb210b8576
+a_after_b 280aae391bc19feeaada8da3c18cef75561916331ae0caee55d967cb210b8576
+b_after_b 055442db1a3a9e8903088fbbe20d587aac1b9ff192465b85c90fb746d4148aab
+ORACLE_MATCH /agent/gas-001/results/work-a/branch.txt
+ORACLE_MATCH /agent/gas-001/results/work-b/branch.txt

@@ -1,0 +1,10 @@
+GAS001-INPUT 1
+id prefix-beta
+item 2
+item 7
+item 1
+item 8
+item 2
+item 8
+item 1
+item 8

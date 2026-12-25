@@ -1,0 +1,2 @@
+REJECT reason=input_mismatch checkpoint_id=prefix-alpha resume_id=prefix-beta checkpoint_hash=998c466089341a86 resume_hash=e6e8d2aa152a8e02
+rc 4
