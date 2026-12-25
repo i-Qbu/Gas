@@ -1,0 +1,8 @@
+GAS001-CONT 1
+id cont-same
+item 5
+item 3
+item 5
+item 8
+item 9
+item 7
