@@ -129,9 +129,6 @@ def cmd_check_result(args) -> int:
     if args.cont:
         _, cont = parse_items(args.cont, "GAS001-CONT")
         items.extend(cont)
-    if args.values:
-        items = [int(x, 10) for x in args.values.split(",") if x]
-        # values-only mode ignores prefix items when --values is set and --prefix is '-'
     steps, acc, mix, trace = apply_all(items)
     got = parse_result(args.result)
     expect = {

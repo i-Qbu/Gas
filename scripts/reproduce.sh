@@ -30,7 +30,8 @@ metric_elapsed() { awk '$1=="elapsed_ns"{print $2; exit}' "$1"; }
 
 : > "$OUT/summary.txt"
 echo "GAS-001 reproduce start $(date -u +%Y-%m-%dT%H:%M:%SZ)" | tee "$LOG/00-start.txt"
-echo "spec_commit $(git -C "$ROOT" rev-parse HEAD 2>/dev/null || echo unknown)" | tee -a "$LOG/00-start.txt"
+echo "head_commit $(git -C "$ROOT" rev-parse HEAD 2>/dev/null || echo unknown)" | tee -a "$LOG/00-start.txt"
+echo "spec_commit $(git -C "$ROOT" rev-list --max-parents=0 HEAD 2>/dev/null || echo unknown)" | tee -a "$LOG/00-start.txt"
 git -C "$ROOT" log --oneline -5 >> "$LOG/00-start.txt" || true
 uname -a >> "$LOG/00-start.txt"
 g++ --version | head -1 >> "$LOG/00-start.txt"
