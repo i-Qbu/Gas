@@ -1,0 +1,24 @@
+checkpoint_bytes 179
+checkpoint_sha256 96926a336d04f2c5aa225f8ff5aeea8213bf63455a972175eccfc6ee55bd201e
+elapsed_ns_control_1 52128
+elapsed_ns_control_2 43867
+elapsed_ns_checkpoint 45746
+elapsed_ns_resume_same_a 58083
+elapsed_ns_resume_same_b 57504
+elapsed_ns_branch_a 57193
+elapsed_ns_branch_b 57400
+pid_checkpoint 2256
+pid_resume_same_a 2270
+pid_resume_same_b 2271
+control_steps 14
+control_acc 68
+control_mix d80037877af8b7e0
+control_trace 3 1 4 1 5 9 2 6 5 3 5 8 9 7
+branch_a_acc 59
+branch_a_mix 88d647bb555a2cad
+branch_a_trace 3 1 4 1 5 9 2 6 2 7 1 8 2 8
+branch_b_acc 44
+branch_b_mix 13f116e527e7d1ec
+branch_b_trace 3 1 4 1 5 9 2 6 1 4 1 4 2 1
+c6_final OK steps=4 acc=9 mix=ed0bc087f3f280f2 last_seq=4 pid=2349 pid_observer=2430
+c6_applied_count 4

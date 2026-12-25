@@ -1,0 +1,12 @@
+PASS C3-determinism control runs match each other and the oracle
+PASS C1 checkpoint matches prefix state, input identity, and checksum
+PASS C2 two distinct resume processes A and B
+PASS C3 same-input resume A and B match control and oracle
+PASS C4 different inputs branch as expected and do not corrupt the other state
+PASS C5 input-mismatch rejected rc=4
+PASS C5 corrupt-payload rejected rc=3
+PASS C5 truncated rejected rc=3
+PASS C5 bad-checksum rejected rc=3
+PASS C6 two endpoints observe one task; switching and replay do not duplicate work
+FAILS 0
+OVERALL PASS

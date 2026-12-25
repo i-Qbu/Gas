@@ -1,0 +1,10 @@
+GAS001-CKPT 1
+input_id prefix-alpha
+input_hash 998c466089341a86
+point after_prefix
+steps 8
+acc 31
+mix 78485b6703def58c
+trace_len 8
+trace 3 1 4 1 5 9 2 6
+checksum 5d5ca51d0c8d4391

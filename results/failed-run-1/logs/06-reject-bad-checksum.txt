@@ -1,0 +1,2 @@
+REJECT reason=checksum_mismatch
+rc 3

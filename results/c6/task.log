@@ -1,0 +1,9 @@
+START pid=2349
+APPLIED seq=1 value=3 steps=1 acc=3 mix=af63be4c8601b993
+APPLIED seq=2 value=1 steps=2 acc=4 mix=0835ee07b4ee5314
+APPLIED seq=3 value=4 steps=3 acc=8 mix=e1f6871870f72433
+ALREADY seq=2 value=1 steps=3
+APPLIED seq=4 value=1 steps=4 acc=9 mix=ed0bc087f3f280f2
+ALREADY seq=4 value=1 steps=4
+SHUTDOWN
+STOP steps=4 last_seq=4

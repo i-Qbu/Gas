@@ -1,0 +1,12 @@
+FAIL C3-determinism control runs
+PASS C1 checkpoint matches prefix state, input identity, and checksum
+PASS C2 two distinct resume processes A and B
+FAIL C3 same-input match
+FAIL C4 branch isolation
+PASS C5 input-mismatch rejected rc=4
+PASS C5 corrupt-payload rejected rc=3
+PASS C5 truncated rejected rc=3
+PASS C5 bad-checksum rejected rc=3
+PASS C6 two endpoints observe one task; switching and replay do not duplicate work
+FAILS 3
+OVERALL FAIL

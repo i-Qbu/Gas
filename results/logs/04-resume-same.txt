@@ -1,0 +1,7 @@
+== resume A and B same input ==
+OK resume steps=14 acc=68 mix=d80037877af8b7e0 pid=2270 elapsed_ns=58083
+OK resume steps=14 acc=68 mix=d80037877af8b7e0 pid=2271 elapsed_ns=57504
+shell_pid_a 2270 shell_pid_b 2271 rc_a 0 rc_b 0
+ORACLE_MATCH /agent/gas-001/results/work-a/resume-same.txt
+ORACLE_MATCH /agent/gas-001/results/work-b/resume-same.txt
+pid_checkpoint 2256 pid_resume_a 2270 pid_resume_b 2271

@@ -1,0 +1,5 @@
+== control twice ==
+OK control steps=14 acc=68 mix=d80037877af8b7e0 pid=2240 elapsed_ns=52128
+OK control steps=14 acc=68 mix=d80037877af8b7e0 pid=2241 elapsed_ns=43867
+ORACLE_MATCH /agent/gas-001/results/control-1.txt
+ORACLE_MATCH /agent/gas-001/results/control-2.txt

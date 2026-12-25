@@ -1,0 +1,30 @@
+== branch A and B different inputs ==
+OK resume steps=14 acc=59 mix=88d647bb555a2cad pid=1969 elapsed_ns=57281
+OK resume steps=14 acc=44 mix=13f116e527e7d1ec pid=1973 elapsed_ns=57942
+ckpt_before 96926a336d04f2c5aa225f8ff5aeea8213bf63455a972175eccfc6ee55bd201e
+ckpt_after  96926a336d04f2c5aa225f8ff5aeea8213bf63455a972175eccfc6ee55bd201e
+a_after_a 0a234cc7c86042ff275254d0d5c957aaa0cb8d8b63d6f80a1dcc00f6cb60fa75
+a_after_b 0a234cc7c86042ff275254d0d5c957aaa0cb8d8b63d6f80a1dcc00f6cb60fa75
+b_after_b 90e4d68d402c0e08b1c5d78fa50e923c85d1be33470404ef9c1ce87bfc4b6c60
+Traceback (most recent call last):
+  File "/agent/gas-001/tests/oracle.py", line 250, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/agent/gas-001/tests/oracle.py", line 246, in main
+    return args.func(args)
+           ^^^^^^^^^^^^^^^
+  File "/agent/gas-001/tests/oracle.py", line 132, in cmd_check_result
+    if args.values:
+       ^^^^^^^^^^^
+AttributeError: 'Namespace' object has no attribute 'values'
+Traceback (most recent call last):
+  File "/agent/gas-001/tests/oracle.py", line 250, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/agent/gas-001/tests/oracle.py", line 246, in main
+    return args.func(args)
+           ^^^^^^^^^^^^^^^
+  File "/agent/gas-001/tests/oracle.py", line 132, in cmd_check_result
+    if args.values:
+       ^^^^^^^^^^^
+AttributeError: 'Namespace' object has no attribute 'values'

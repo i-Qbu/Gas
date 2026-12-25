@@ -1,0 +1,24 @@
+== operator endpoints ==
+task_shell_pid 2349 ready=2349
+observe_a OK steps=0 acc=0 mix=cbf29ce484222325 last_seq=0 pid=2349 pid_observer=2357
+observe_b OK steps=0 acc=0 mix=cbf29ce484222325 last_seq=0 pid=2349 pid_observer=2359
+endpoint-A APPLIED seq=1 steps=1 acc=3 mix=af63be4c8601b993 last_seq=1 pid_operator=2371
+observe_after_1 OK steps=1 acc=3 mix=af63be4c8601b993 last_seq=1 pid=2349 pid_observer=2379
+endpoint-B APPLIED seq=2 steps=2 acc=4 mix=0835ee07b4ee5314 last_seq=2 pid_operator=2384
+observe_after_2 OK steps=2 acc=4 mix=0835ee07b4ee5314 last_seq=2 pid=2349 pid_observer=2392
+endpoint-A APPLIED seq=3 steps=3 acc=8 mix=e1f6871870f72433 last_seq=3 pid_operator=2397
+observe_after_3 OK steps=3 acc=8 mix=e1f6871870f72433 last_seq=3 pid=2349 pid_observer=2405
+endpoint-B-dup ALREADY seq=2 steps=3 last_seq=3 pid_operator=2410
+observe_after_dup OK steps=3 acc=8 mix=e1f6871870f72433 last_seq=3 pid=2349 pid_observer=2418
+concurrent_a pid=2419 rc=0 APPLIED seq=4 steps=4 acc=9 mix=ed0bc087f3f280f2 last_seq=4 pid_operator=2419
+concurrent_b pid=2420 rc=0 ALREADY seq=4 steps=4 last_seq=4 pid_operator=2420
+final_observe OK steps=4 acc=9 mix=ed0bc087f3f280f2 last_seq=4 pid=2349 pid_observer=2430
+OK shutdown
+applied_count 4 already_count 2
+steps s0=0 s1=1 s2=2 s3=3 s2dup=3 s4=4
+ORACLE_MATCH observe steps=4 acc=9 mix=ed0bc087f3f280f2
+applied_seqs:
+      1 1
+      1 2
+      1 3
+      1 4

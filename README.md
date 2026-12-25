@@ -42,4 +42,4 @@ make
 
 ## 結果
 
-実行後の記録は `docs/gas-001-results.md`。条件を満たさない場合は、不合格として残す。
+実行後の記録は `docs/gas-001-results.md`。生ログは `results/`。条件を満たさない場合は、不合格として残す。最初の不合格実行は `results/failed-run-1/` に残している。
